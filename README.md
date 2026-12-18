@@ -1,4 +1,9 @@
 # 📈 AI Investor Platform
+
+## Live Demo (Deployed URL)
+
+**Deployed URL:** https://anandasreekar-ai-investor-platfo-ai-investor-platformapp-ejzgbk.streamlit.app/
+
 ### ET AI Hackathon 2026 — Problem Statement 6: AI for the Indian Investor
 
 > **Turning raw market data into actionable, money-making decisions for India's 14 crore+ retail investors.**
@@ -90,19 +95,19 @@ ai-investor-platform/
 │
 ├── pages_content/
 │   ├── dashboard.py              # Market Overview
-│   ├── portfolio.py              # Portfolio Insights
-│   ├── radar.py                  # Trade Opportunities / Opportunity Radar
-│   ├── chart.py                  # Stock Deep Dive / Chart Intelligence
-│   └── video_preview.py          # Market Briefings / AI Video Engine
+│   ├── portfolio.py               # Portfolio Insights
+│   ├── radar.py                   # Trade Opportunities / Opportunity Radar
+│   ├── chart.py                   # Stock Deep Dive / Chart Intelligence
+│   └── video_preview.py           # Market Briefings / AI Video Engine
 │
 ├── agents/
-│   ├── radar_agent.py            # Signal detection logic
-│   ├── chart_agent.py            # Pattern detection logic
-│   ├── portfolio_agent.py        # Portfolio analysis logic
-│   └── orchestrator.py           # Agent coordination
+│   ├── radar_agent.py             # Signal detection logic
+│   ├── chart_agent.py             # Pattern detection logic
+│   ├── portfolio_agent.py         # Portfolio analysis logic
+│   └── orchestrator.py            # Agent coordination
 │
 └── utils/
-    └── helpers.py                # Shared utilities
+    └── helpers.py                 # Shared utilities
 ```
 
 ---
